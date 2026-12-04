@@ -1,0 +1,5 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"U1";"QFN8P50_160X160X50L40X20N";1;"NT3H1101";;;
+2;"R1";"C_0402_1005Metric";1;"47ohm";;;
+3;"D1";"D_0805_2012Metric";1;"LED";;;
+4;"C1";"C_0402_1005Metric";1;"220nF";;;
